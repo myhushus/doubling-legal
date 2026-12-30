@@ -12,12 +12,12 @@ Primary URLs:
 Current document version: 1.0
 Effective date: October 14, 2026
 
-Privacy and Terms use versioned `/en/v1.0/`, `/ko/v1.0/`, and
-`/tr/v1.0/` paths under their existing URLs. The browser language selects
-English, Korean or Turkish for Privacy and Terms, with English as the fallback.
-The app can pass
-`?lang=tr` on the existing public URLs for its Turkish setting. The Turkish
-section of the shared license page is also directly reachable at `/licenses/#tr`.
+Privacy and Terms use versioned `/en/v1.0/`, `/ko/v1.0/`, `/tr/v1.0/`, and
+`/vi/v1.0/` paths under their existing URLs. The browser language selects
+English, Korean, Turkish, or Vietnamese, with English as the fallback.
+The app passes `?lang=tr` or `?lang=vi` on the existing public URLs when its
+effective language is Turkish or Vietnamese. The shared license page also
+links directly to `/licenses/#tr` and `/licenses/#vi`.
 
 The policies describe manual treadmill use and the retirement of Apple Health
 and Health Connect integration. Earlier records or backups may still hold
